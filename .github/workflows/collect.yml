@@ -28,39 +28,39 @@ jobs:
 
       - name: Coletar dados da Câmara e da Prefeitura
         env:
-          CITY_NAME: ${{ vars.CITY_NAME }}
-          CITY_UF: ${{ vars.CITY_UF }}
-          CITY_SLUG: ${{ vars.CITY_SLUG }}
-          CITY_IBGE: ${{ vars.CITY_IBGE }}
-          SITE_NAME: ${{ vars.SITE_NAME }}
-          SOURCE_TYPE: ${{ vars.SOURCE_TYPE }}
-          CAMARA_URL: ${{ vars.CAMARA_URL }}
-          PREFEITURA_URL: ${{ vars.PREFEITURA_URL }}
-          PREFEITURA_CNPJ: ${{ vars.PREFEITURA_CNPJ }}
-          PREFEITURA_FATOR_ID: ${{ vars.PREFEITURA_FATOR_ID }}
-          PREFEITURA_PROCEDE_SLUG: ${{ vars.PREFEITURA_PROCEDE_SLUG }}
-          TRANSPARENCIA_URL: ${{ vars.TRANSPARENCIA_URL }}
-          DIARIO_URL: ${{ vars.DIARIO_URL }}
-          SAPL_URL: ${{ vars.SAPL_URL }}
-          PLACES_LABEL: ${{ vars.PLACES_LABEL }}
-          PLACES: ${{ vars.PLACES }}
-          LEGISLATURE_START: ${{ vars.LEGISLATURE_START }}
+          CITY_NAME: ${{ vars.CITY_NAME || 'Serra do Ramalho' }}
+          CITY_UF: ${{ vars.CITY_UF || 'BA' }}
+          CITY_SLUG: ${{ vars.CITY_SLUG || 'serra-do-ramalho' }}
+          CITY_IBGE: ${{ vars.CITY_IBGE || '2930154' }}
+          SITE_NAME: ${{ vars.SITE_NAME || 'Radar Serra do Ramalho' }}
+          SOURCE_TYPE: ${{ vars.SOURCE_TYPE || 'betha-diario' }}
+          CAMARA_URL: ${{ vars.CAMARA_URL || 'https://www.camaraserradoramalho.ba.gov.br/' }}
+          PREFEITURA_URL: ${{ vars.PREFEITURA_URL || 'https://serradoramalho.ba.gov.br/' }}
+          PREFEITURA_CNPJ: ${{ vars.PREFEITURA_CNPJ || '16.417.784/0001-98' }}
+          PREFEITURA_FATOR_ID: ${{ vars.PREFEITURA_FATOR_ID || 'pm_serradoramalho' }}
+          PREFEITURA_PROCEDE_SLUG: ${{ vars.PREFEITURA_PROCEDE_SLUG || 'serradoramalho' }}
+          TRANSPARENCIA_URL: ${{ vars.TRANSPARENCIA_URL || 'https://transparencia.camaraserradoramalho.ba.gov.br/' }}
+          DIARIO_URL: ${{ vars.DIARIO_URL || 'https://diario.camaraserradoramalho.ba.gov.br' }}
+          SAPL_URL: ${{ vars.SAPL_URL || '' }}
+          PLACES_LABEL: ${{ vars.PLACES_LABEL || 'agrovila' }}
+          PLACES: ${{ vars.PLACES || 'Agrovila 01,Agrovila 02,Agrovila 03,Agrovila 04,Agrovila 05,Agrovila 06,Agrovila 07,Agrovila 08,Agrovila 09,Agrovila 10,Agrovila 11,Agrovila 12,Agrovila 13,Agrovila 14,Agrovila 15,Agrovila 16,Agrovila 17,Agrovila 18,Agrovila 19,Agrovila 20,Agrovila 21,Agrovila 22,Agrovila 23,Bela Vista,Centro,Baixada,Colônia,Caraíbas,Boa Vista,Taquari,Campinhos,Pambu,Feira Livre,Sede,Vila Nova,Pajeú,Jatobá,Lagoa do Mato,Barreiro Grande,Palmeiras,Sítio Novo,Barra da Lapa,Nova Brasília,Jenipapo,Riacho Seco,Água Fria,Passagem,Pituba' }}
+          LEGISLATURE_START: ${{ vars.LEGISLATURE_START || '2025-01-01' }}
         run: |
           node scripts/collect.mjs
           node scripts/collect-prefeitura.mjs
 
       - name: Coletar Base dos Dados (BigQuery, opcional se GCP_SA_KEY estiver configurada)
         env:
-          CITY_NAME: ${{ vars.CITY_NAME }}
-          CITY_UF: ${{ vars.CITY_UF }}
-          CITY_SLUG: ${{ vars.CITY_SLUG }}
-          CITY_IBGE: ${{ vars.CITY_IBGE }}
-          GCP_PROJECT_ID: ${{ vars.GCP_PROJECT_ID }}
-          SITE_NAME: ${{ vars.SITE_NAME }}
-          SOURCE_TYPE: ${{ vars.SOURCE_TYPE }}
-          CAMARA_URL: ${{ vars.CAMARA_URL }}
-          PLACES_LABEL: ${{ vars.PLACES_LABEL }}
-          LEGISLATURE_START: ${{ vars.LEGISLATURE_START }}
+          CITY_NAME: ${{ vars.CITY_NAME || 'Serra do Ramalho' }}
+          CITY_UF: ${{ vars.CITY_UF || 'BA' }}
+          CITY_SLUG: ${{ vars.CITY_SLUG || 'serra-do-ramalho' }}
+          CITY_IBGE: ${{ vars.CITY_IBGE || '2930154' }}
+          GCP_PROJECT_ID: ${{ vars.GCP_PROJECT_ID || 'autoantigravity' }}
+          SITE_NAME: ${{ vars.SITE_NAME || 'Radar Serra do Ramalho' }}
+          SOURCE_TYPE: ${{ vars.SOURCE_TYPE || 'betha-diario' }}
+          CAMARA_URL: ${{ vars.CAMARA_URL || 'https://www.camaraserradoramalho.ba.gov.br/' }}
+          PLACES_LABEL: ${{ vars.PLACES_LABEL || 'agrovila' }}
+          LEGISLATURE_START: ${{ vars.LEGISLATURE_START || '2025-01-01' }}
           GCP_SA_KEY: ${{ secrets.GCP_SA_KEY }}
         run: |
           if [ -z "$GCP_SA_KEY" ]; then
