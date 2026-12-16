@@ -5,7 +5,7 @@
     "cityUf": "BA",
     "cnpj": "16.417.784/0001-98",
     "anoReferencia": 2026,
-    "collectedAt": "2026-12-16T14:18:44.540Z",
+    "collectedAt": "2026-12-16T18:38:56.739Z",
     "portalAtualizadoEm": "16/12/2026 00:00:00",
     "fonte": "Portal da Transparência da Prefeitura (Fator Sistemas + Procede / Diário Oficial)",
     "linksOficiais": [
@@ -56,8 +56,8 @@
     ]
   },
   "resumo": {
-    "empenhado": 118538200.24,
-    "liquidado": 114247243.89,
+    "empenhado": 118539400.24,
+    "liquidado": 114249343.89,
     "pago": 113667086.56,
     "valorContratos": 0,
     "totalLicitacoes": 49,
@@ -70,7 +70,7 @@
       "total": 12,
       "url": "https://serradoramalho.ba.gov.br/transparencia/obras-publicas/"
     },
-    "totalDiarioEdicoes": 209,
+    "totalDiarioEdicoes": 210,
     "licitacoesComContrato": 31,
     "licitacoesComDiario": 46,
     "cadeiaCompleta": 31
@@ -15106,6 +15106,17 @@
     }
   ],
   "diarioEdicoes": [
+    {
+      "id": "diario-2149",
+      "edicao": 2149,
+      "data": "16/12/2026",
+      "pdfUrl": "http://procede.api.br/pdfGateway/serradoramalho/publicacoes/Diario Oficial - PREFEITURA MUNICIPAL DE SERRA DO RAMALHO - Ed 2149.pdf",
+      "totalAtos": 9,
+      "resumoCurto": "LEI N° 730 DE 16 DE DEZEMBRO DE 2026. DISPÕE SOBRE A DENOMINAÇÃO DO POSTO DE SAÚDE DA COMUNIDADE DE PALMAS,COMO ONILDO ALVES E DÁ OUTRAS PROVIDÊNCIAS.\nLEI N° 731 DE 16 DE DEZEMBRO DE 2026. DISPÕE SOBRE A DENOMINAÇÃO DO POSTO DE SAÚDE DA AGROVILA 07, COMO MARINALVA PEREIRA ALVES, E DÁ OUTRAS PROVIDÊNCIAS.\nLEI Nº 729 DE 16 DE DEZEMBRO DE 2026 INSTITUI O DIA MUNICIPAL DA PESSOA IDOSA NO MUNICÍPIO DE SERRA DO RAMALHO, ES",
+      "atosLicitatorios": [],
+      "licitacoesVinculadas": [],
+      "contratacoesVinculadas": []
+    },
     {
       "id": "diario-2148",
       "edicao": 2148,
