@@ -50,7 +50,6 @@ jobs:
           node scripts/collect-prefeitura.mjs
 
       - name: Coletar Base dos Dados (BigQuery, opcional se GCP_SA_KEY estiver configurada)
-        if: ${{ secrets.GCP_SA_KEY != '' }}
         env:
           CITY_NAME: ${{ vars.CITY_NAME }}
           CITY_UF: ${{ vars.CITY_UF }}
@@ -64,6 +63,10 @@ jobs:
           LEGISLATURE_START: ${{ vars.LEGISLATURE_START }}
           GCP_SA_KEY: ${{ secrets.GCP_SA_KEY }}
         run: |
+          if [ -z "$GCP_SA_KEY" ]; then
+            echo "GCP_SA_KEY não configurado — pulando atualização da Base dos Dados."
+            exit 0
+          fi
           printf '%s' "$GCP_SA_KEY" > /tmp/gcp-key.json
           GOOGLE_APPLICATION_CREDENTIALS=/tmp/gcp-key.json node scripts/collect-basedosdados.mjs
           rm -f /tmp/gcp-key.json
