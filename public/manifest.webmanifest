@@ -1,0 +1,16 @@
+{
+  "name": "Radar da Câmara",
+  "short_name": "Radar Câmara",
+  "description": "Transparência legislativa municipal direto dos dados oficiais",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fcfcfb",
+  "theme_color": "#181818",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

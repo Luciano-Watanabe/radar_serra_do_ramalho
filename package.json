@@ -1,0 +1,31 @@
+{
+  "name": "radar-camara",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Painel público de transparência legislativa municipal configurável por .env",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "collect": "node scripts/collect.mjs",
+    "collect:dry": "node scripts/collect.mjs --from-raw",
+    "collect:prefeitura": "node scripts/collect-prefeitura.mjs",
+    "collect:bd": "node scripts/collect-basedosdados.mjs",
+    "collect:all": "node scripts/collect.mjs && node scripts/collect-prefeitura.mjs && node scripts/collect-basedosdados.mjs"
+  },
+  "dependencies": {
+    "@google-cloud/bigquery": "^9.7.2",
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.5.0",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}

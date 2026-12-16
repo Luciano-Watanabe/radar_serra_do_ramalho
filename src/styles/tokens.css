@@ -1,0 +1,51 @@
+/* hallmark: v2.0.0 | genre: editorial | theme: ink (1/3, seed radar-mara-municipal-civic-e892·8c471355·2026-12-15·r0) | ink: paper */
+/* critique: white paper, hueless black ink, hairline rules and one chromatic teal for active civic state */
+/* waive 22: ink and greys at zero chroma because a civic notice board is printed in plain black */
+
+:root {
+  scrollbar-color: var(--color-rule) var(--color-paper);
+  --color-paper: oklch(99.5% 0.003 100);
+  --color-paper-2: oklch(97% 0.004 100);
+  --color-paper-3: oklch(94% 0.006 100);
+  --color-ink: oklch(16% 0 0);
+  --color-ink-2: oklch(28% 0 0);
+  --color-muted: oklch(44% 0 0);
+  --color-rule: oklch(89% 0.004 100);
+  --color-rule-2: oklch(93.5% 0.003 100);
+  --color-accent: oklch(50% 0.095 188);
+  --color-accent-ink: oklch(99.5% 0.003 100);
+  --color-accent-soft: oklch(93% 0.05 190);
+  --color-accent-soft-ink: oklch(27% 0.045 190);
+  --color-focus: oklch(50% 0.095 188);
+
+  --font-display: "Epilogue", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-body: var(--font-display);
+  --font-outlier: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9375rem;
+  --text-base: 1rem;
+  --text-lg: 1.1875rem;
+  --text-xl: 1.5rem;
+  --text-2xl: clamp(1.75rem, 2.8vw, 2.25rem);
+  --text-hero: clamp(2.125rem, 4.2vw, 3.25rem);
+
+  --tracking-display: -0.035em;
+  --display-weight: 700;
+
+  --space-2xs: 0.25rem;
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1.25rem;
+  --space-lg: 2rem;
+  --space-xl: 3rem;
+  --space-2xl: 4.5rem;
+
+  --radius-control: 10px;
+  --radius-card: 12px;
+  --radius-pill: 999px;
+  --rule-hair: 1px;
+  --container-max: 1120px;
+
+  --dur-micro: 140ms;
+}

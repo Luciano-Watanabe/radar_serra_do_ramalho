@@ -1,0 +1,116 @@
+{
+  "citySlug": "serra-do-ramalho",
+  "legislatura": "2025–2028",
+  "totalCadeiras": 13,
+  "transparenciaNotas": [
+    "A Câmara Municipal de Serra do Ramalho não utiliza o SAPL (Interlegis). Os dados são coletados diretamente da API pública do Portal da Transparência (sistema SAI / io.org.br).",
+    "Indicações e Requerimentos contam com autoria individual identificada e link direto para o PDF oficial no portal.",
+    "Leis, Projetos de Lei e Decretos no portal SAI nem sempre registram o vereador autor de forma estruturada — quando o autor não consta no registro oficial, a matéria aparece vinculada à Câmara/Poder Executivo, sem inferência."
+  ],
+  "vereadores": [
+    {
+      "nomePublico": "Vei da 11",
+      "nomeCivil": "Valdeir de Oliveira Rocha",
+      "partido": "PSDB",
+      "agrovilaBase": "Agrovila 11",
+      "atual": true,
+      "aliases": ["VALDEIR DE OLIVEIRA ROCHA", "VEI DA 11"]
+    },
+    {
+      "nomePublico": "Jô da 5",
+      "nomeCivil": "Joseli Evangelista Modesto",
+      "partido": "PSDB",
+      "agrovilaBase": "Agrovila 05",
+      "atual": true,
+      "aliases": ["JOSELI EVANGELISTA MODESTO", "JO DA 5", "JO DA 05"]
+    },
+    {
+      "nomePublico": "Cláudio Cardoso",
+      "nomeCivil": "Cláudio Cardoso Ferreira",
+      "partido": "PDT",
+      "agrovilaBase": "Sede",
+      "atual": true,
+      "aliases": ["CLAUDIO CARDOSO FERREIRA", "CLAUDIO CARDOSO"]
+    },
+    {
+      "nomePublico": "Zé Aparecido",
+      "nomeCivil": "José Aparecido da Silva",
+      "partido": "PSDB",
+      "agrovilaBase": "Agrovila 09",
+      "atual": true,
+      "aliases": ["JOSE APARECIDO DA SILVA", "ZE APARECIDO"]
+    },
+    {
+      "nomePublico": "Almiro",
+      "nomeCivil": "Almiro das Neves Silva",
+      "partido": "PL",
+      "agrovilaBase": "",
+      "atual": true,
+      "aliases": ["ALMIRO DAS NEVES SILVA", "ALMIRO"]
+    },
+    {
+      "nomePublico": "Julinho Reis",
+      "nomeCivil": "Julianderson de Castro Silva Reis",
+      "partido": "Republicanos",
+      "agrovilaBase": "",
+      "atual": true,
+      "aliases": ["JULIANDERSON DE CASTRO SILVA REIS", "JULINHO REIS", "JULINHO REIS PE NO CHAO"]
+    },
+    {
+      "nomePublico": "Thiago Caraíbas",
+      "nomeCivil": "Thiago Carlos Cardoso Caraíba",
+      "partido": "PSDB",
+      "agrovilaBase": "Caraíbas",
+      "atual": true,
+      "aliases": ["THIAGO CARLOS CARDOSO CARAIBA", "THIAGO CARLOS CARDOSO CARAIBAS", "THIAGO CARAIBAS"]
+    },
+    {
+      "nomePublico": "Zico da 21",
+      "nomeCivil": "Eziquiel França de Souza",
+      "partido": "Republicanos",
+      "agrovilaBase": "Agrovila 21",
+      "atual": true,
+      "aliases": ["EZIQUIEL FRANCA DE SOUZA", "ZICO DA 21"]
+    },
+    {
+      "nomePublico": "Dai da Baixada",
+      "nomeCivil": "Odair José Pereira dos Santos",
+      "partido": "PSDB",
+      "agrovilaBase": "Baixada",
+      "atual": true,
+      "aliases": ["ODAIR JOSE PEREIRA DOS SANTOS", "DAI DA BAIXADA"]
+    },
+    {
+      "nomePublico": "Prof. Atenildo",
+      "nomeCivil": "Atenildo Santos do Nascimento",
+      "partido": "União Brasil",
+      "agrovilaBase": "",
+      "atual": true,
+      "aliases": ["ATENILDO SANTOS DO NASCIMENTO", "ATENILDO DOS SANTOS NASCIMENTO", "PROF ATENILDO"]
+    },
+    {
+      "nomePublico": "Jhone do Povão",
+      "nomeCivil": "Jhone Gonçalves Silva",
+      "partido": "PL",
+      "agrovilaBase": "",
+      "atual": true,
+      "aliases": ["JHONE GONCALVES SILVA", "JHONE DO POVAO"]
+    },
+    {
+      "nomePublico": "Adalberto da Colônia",
+      "nomeCivil": "Adalberto Pereira do Nascimento",
+      "partido": "PT",
+      "agrovilaBase": "Colônia",
+      "atual": true,
+      "aliases": ["ADALBERTO PEREIRA DO NASCIMENTO", "ADALBERTO DA COLONIA"]
+    },
+    {
+      "nomePublico": "Serginho da 06",
+      "nomeCivil": "Sérgio Santos Souza",
+      "partido": "PL",
+      "agrovilaBase": "Agrovila 06",
+      "atual": true,
+      "aliases": ["SERGIO SANTOS SOUZA", "SERGINHO DA 06", "SERGINHO DA 6"]
+    }
+  ]
+}

@@ -1,0 +1,274 @@
+{
+  "meta": {
+    "cityName": "Serra do Ramalho",
+    "cityUf": "BA",
+    "idMunicipio": "2930154",
+    "gcpProjectId": "autoantigravity",
+    "collectedAt": "2026-12-16T15:24:52.094Z",
+    "fonte": "Base dos Dados (basedosdados.org via Google BigQuery)"
+  },
+  "ibge": {
+    "populacaoAtual": {
+      "ano": 2025,
+      "valor": 36252
+    },
+    "pibAtual": {
+      "ano": 2023,
+      "valorReais": 521086000,
+      "perCapitaEstimado": 14374
+    },
+    "seriePopulacao": [
+      {
+        "ano": 2025,
+        "populacao": 36252
+      },
+      {
+        "ano": 2024,
+        "populacao": 36119
+      },
+      {
+        "ano": 2023,
+        "populacao": 34222
+      },
+      {
+        "ano": 2022,
+        "populacao": 34222
+      },
+      {
+        "ano": 2021,
+        "populacao": 31362
+      }
+    ]
+  },
+  "siconfi": {
+    "ano": 2025,
+    "despesasPorFuncao": [
+      {
+        "funcao": "Despesas Exceto Intraorçamentárias",
+        "valorPago": 196175297.04
+      },
+      {
+        "funcao": "Educação",
+        "valorPago": 89865220.71
+      },
+      {
+        "funcao": "Ensino Fundamental",
+        "valorPago": 76551725.68
+      },
+      {
+        "funcao": "Saúde",
+        "valorPago": 35985605.12
+      },
+      {
+        "funcao": "Administração Geral",
+        "valorPago": 24911444.910000004
+      },
+      {
+        "funcao": "Previdência Social",
+        "valorPago": 18277099.71
+      },
+      {
+        "funcao": "Previdência Básica",
+        "valorPago": 17530783.53
+      },
+      {
+        "funcao": "Atenção Básica",
+        "valorPago": 15563257.33
+      },
+      {
+        "funcao": "Despesas Intraorçamentárias",
+        "valorPago": 13580553.79
+      },
+      {
+        "funcao": "Assistência Hospitalar e Ambulatorial",
+        "valorPago": 12978096.83
+      },
+      {
+        "funcao": "Administração",
+        "valorPago": 12543126.1
+      },
+      {
+        "funcao": "Urbanismo",
+        "valorPago": 12250478.08
+      },
+      {
+        "funcao": "Educação Infantil",
+        "valorPago": 11703393.64
+      },
+      {
+        "funcao": "Serviços Urbanos",
+        "valorPago": 10495266.17
+      },
+      {
+        "funcao": "Cultura",
+        "valorPago": 8206320.91
+      }
+    ]
+  },
+  "ideb": [
+    {
+      "ano": 2025,
+      "ensino": "fundamental",
+      "anosEscolares": "finais (6-9)",
+      "ideb": 4.3
+    },
+    {
+      "ano": 2025,
+      "ensino": "fundamental",
+      "anosEscolares": "iniciais (1-5)",
+      "ideb": 5.6
+    },
+    {
+      "ano": 2023,
+      "ensino": "fundamental",
+      "anosEscolares": "finais (6-9)",
+      "ideb": 4
+    },
+    {
+      "ano": 2023,
+      "ensino": "fundamental",
+      "anosEscolares": "iniciais (1-5)",
+      "ideb": 5
+    },
+    {
+      "ano": 2021,
+      "ensino": "fundamental",
+      "anosEscolares": "finais (6-9)",
+      "ideb": 4.4
+    },
+    {
+      "ano": 2021,
+      "ensino": "fundamental",
+      "anosEscolares": "iniciais (1-5)",
+      "ideb": 5.2
+    },
+    {
+      "ano": 2019,
+      "ensino": "fundamental",
+      "anosEscolares": "finais (6-9)",
+      "ideb": null
+    },
+    {
+      "ano": 2019,
+      "ensino": "fundamental",
+      "anosEscolares": "iniciais (1-5)",
+      "ideb": 4.8
+    },
+    {
+      "ano": 2017,
+      "ensino": "fundamental",
+      "anosEscolares": "finais (6-9)",
+      "ideb": 3.8
+    },
+    {
+      "ano": 2017,
+      "ensino": "fundamental",
+      "anosEscolares": "iniciais (1-5)",
+      "ideb": 4.6
+    }
+  ],
+  "tse": {
+    "eleitos2024": [
+      {
+        "cargo": "prefeito",
+        "partido": "PSDB",
+        "resultado": "eleito",
+        "numero": "45",
+        "votos": 14460
+      },
+      {
+        "cargo": "vereador",
+        "partido": "PSDB",
+        "resultado": "eleito por qp",
+        "numero": "45000",
+        "votos": 1406
+      },
+      {
+        "cargo": "vereador",
+        "partido": "PSDB",
+        "resultado": "eleito por qp",
+        "numero": "45555",
+        "votos": 925
+      },
+      {
+        "cargo": "vereador",
+        "partido": "PDT",
+        "resultado": "eleito por qp",
+        "numero": "12222",
+        "votos": 818
+      },
+      {
+        "cargo": "vereador",
+        "partido": "PSDB",
+        "resultado": "eleito por qp",
+        "numero": "45123",
+        "votos": 700
+      },
+      {
+        "cargo": "vereador",
+        "partido": "PL",
+        "resultado": "eleito por qp",
+        "numero": "22888",
+        "votos": 679
+      },
+      {
+        "cargo": "vereador",
+        "partido": "REPUBLICANOS",
+        "resultado": "eleito por qp",
+        "numero": "10456",
+        "votos": 631
+      },
+      {
+        "cargo": "vereador",
+        "partido": "PSDB",
+        "resultado": "eleito por media",
+        "numero": "45444",
+        "votos": 600
+      },
+      {
+        "cargo": "vereador",
+        "partido": "REPUBLICANOS",
+        "resultado": "eleito por qp",
+        "numero": "10444",
+        "votos": 598
+      },
+      {
+        "cargo": "vereador",
+        "partido": "PSDB",
+        "resultado": "eleito por media",
+        "numero": "45456",
+        "votos": 531
+      },
+      {
+        "cargo": "vereador",
+        "partido": "UNIÃO",
+        "resultado": "eleito por qp",
+        "numero": "44000",
+        "votos": 514
+      },
+      {
+        "cargo": "vereador",
+        "partido": "PL",
+        "resultado": "eleito por qp",
+        "numero": "22000",
+        "votos": 504
+      },
+      {
+        "cargo": "vereador",
+        "partido": "PT",
+        "resultado": "eleito por qp",
+        "numero": "13456",
+        "votos": 496
+      },
+      {
+        "cargo": "vereador",
+        "partido": "PL",
+        "resultado": "eleito por media",
+        "numero": "22006",
+        "votos": 464
+      }
+    ],
+    "totalDoadoresAnalisados": 60,
+    "cruzamentoDoadoresContratados": []
+  }
+}
