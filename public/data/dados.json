@@ -7,7 +7,7 @@
     "sourceType": "betha-diario",
     "sourceAdapter": "sai-v3",
     "orgaoNome": "Câmara Municipal de Serra do Ramalho",
-    "collectedAt": "2026-12-16T18:38:29.399Z",
+    "collectedAt": "2026-12-19T14:49:52.369Z",
     "legislatureStart": "2025-01-01",
     "legislaturaLabel": "2025–2028",
     "totalCadeiras": 13,
@@ -9808,6 +9808,38 @@
       "legislaturaAtual": true
     },
     {
+      "id": "sai-lei-140949",
+      "tipoOriginal": "Projetos de Lei",
+      "numero": "Projetos de Lei nº 690",
+      "ano": 2025,
+      "data": "2025-06-30",
+      "dataExata": true,
+      "ementa": "Declara os festejos de nossa senhora do amparo, dosdias 06 a 15 de agosto, agrovila 05, como patrimônio cultural e imateriasl do município de serra do ramalho - ba e dá outras pr...",
+      "justificativa": "Declara os festejos de nossa senhora do amparo, dosdias 06 a 15 de agosto, agrovila 05, como patrimônio cultural e imateriasl do município de serra do ramalho - ba e dá outras pr...",
+      "justificativaOrigem": "oficial",
+      "categoria": "lei",
+      "regra": "Projeto de lei, lei, resolução ou decreto",
+      "temas": [
+        {
+          "id": "esporte-lazer",
+          "label": "Praças, Esporte e Lazer"
+        }
+      ],
+      "lugares": [
+        "Agrovila 05"
+      ],
+      "autoresSlugs": [
+        "poder-legislativo"
+      ],
+      "autoresNomes": [
+        "Poder Legislativo"
+      ],
+      "situacao": "Em tramitação",
+      "linkOficial": "https://sai2.io.org.br/Handler.ashx?f=f&query=4b9769e6-be6f-4702-97a3-19df168b1e69.pdf",
+      "fonte": "Portal da Transparência (Leis e Atos Normativos)",
+      "legislaturaAtual": true
+    },
+    {
       "id": "sai-lei-140948",
       "tipoOriginal": "Projetos de Lei",
       "numero": "Projetos de Lei nº 690",
@@ -9837,38 +9869,6 @@
       ],
       "situacao": "Em tramitação",
       "linkOficial": "https://sai2.io.org.br/Handler.ashx?f=f&query=83dd1843-5a1c-4b7c-a787-c77826bed110.pdf",
-      "fonte": "Portal da Transparência (Leis e Atos Normativos)",
-      "legislaturaAtual": true
-    },
-    {
-      "id": "sai-lei-140949",
-      "tipoOriginal": "Projetos de Lei",
-      "numero": "Projetos de Lei nº 690",
-      "ano": 2025,
-      "data": "2025-06-30",
-      "dataExata": true,
-      "ementa": "Declara os festejos de nossa senhora do amparo, dosdias 06 a 15 de agosto, agrovila 05, como patrimônio cultural e imateriasl do município de serra do ramalho - ba e dá outras pr...",
-      "justificativa": "Declara os festejos de nossa senhora do amparo, dosdias 06 a 15 de agosto, agrovila 05, como patrimônio cultural e imateriasl do município de serra do ramalho - ba e dá outras pr...",
-      "justificativaOrigem": "oficial",
-      "categoria": "lei",
-      "regra": "Projeto de lei, lei, resolução ou decreto",
-      "temas": [
-        {
-          "id": "esporte-lazer",
-          "label": "Praças, Esporte e Lazer"
-        }
-      ],
-      "lugares": [
-        "Agrovila 05"
-      ],
-      "autoresSlugs": [
-        "poder-legislativo"
-      ],
-      "autoresNomes": [
-        "Poder Legislativo"
-      ],
-      "situacao": "Em tramitação",
-      "linkOficial": "https://sai2.io.org.br/Handler.ashx?f=f&query=4b9769e6-be6f-4702-97a3-19df168b1e69.pdf",
       "fonte": "Portal da Transparência (Leis e Atos Normativos)",
       "legislaturaAtual": true
     },

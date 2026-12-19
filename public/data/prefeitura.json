@@ -5,8 +5,8 @@
     "cityUf": "BA",
     "cnpj": "16.417.784/0001-98",
     "anoReferencia": 2026,
-    "collectedAt": "2026-12-16T18:38:56.739Z",
-    "portalAtualizadoEm": "16/12/2026 00:00:00",
+    "collectedAt": "2026-12-19T14:50:18.900Z",
+    "portalAtualizadoEm": "19/12/2026 00:00:00",
     "fonte": "Portal da Transparência da Prefeitura (Fator Sistemas + Procede / Diário Oficial)",
     "linksOficiais": [
       {
@@ -56,9 +56,9 @@
     ]
   },
   "resumo": {
-    "empenhado": 118539400.24,
-    "liquidado": 114249343.89,
-    "pago": 113667086.56,
+    "empenhado": 122855306.36,
+    "liquidado": 118941261.6,
+    "pago": 113826822.29,
     "valorContratos": 0,
     "totalLicitacoes": 49,
     "totalContratos": 330,
@@ -70,7 +70,7 @@
       "total": 12,
       "url": "https://serradoramalho.ba.gov.br/transparencia/obras-publicas/"
     },
-    "totalDiarioEdicoes": 210,
+    "totalDiarioEdicoes": 212,
     "licitacoesComContrato": 31,
     "licitacoesComDiario": 46,
     "cadeiaCompleta": 31
@@ -15107,11 +15107,33 @@
   ],
   "diarioEdicoes": [
     {
+      "id": "diario-2151",
+      "edicao": 2151,
+      "data": "18/12/2026",
+      "pdfUrl": "http://procede.api.br/pdfGateway/serradoramalho/publicacoes/Diario Oficial - PREFEITURA MUNICIPAL DE SERRA DO RAMALHO - Ed 2151.pdf",
+      "totalAtos": 1,
+      "resumoCurto": "DECRETO Nº 503 DE 18 DE DEZEMBRO DE 2026. DISPÕE SOBRE A ALTERAÇÃO NA COMPOSIÇÃO DOS MEMBROS DO CONSELHO MUNICIPAL DOS DIREITOS DA CRIANÇA E DO ADOLESCENTE, CONFORME A LEI MUNICIPAL DE Nº 540 DE 23 DE MARÇO DE 2023 E DÁ OUTRAS PROVIDÊNCIAS.",
+      "atosLicitatorios": [],
+      "licitacoesVinculadas": [],
+      "contratacoesVinculadas": []
+    },
+    {
+      "id": "diario-2150",
+      "edicao": 2150,
+      "data": "17/12/2026",
+      "pdfUrl": "http://procede.api.br/pdfGateway/serradoramalho/publicacoes/Diario Oficial - PREFEITURA MUNICIPAL DE SERRA DO RAMALHO - Ed 2150.pdf",
+      "totalAtos": 2,
+      "resumoCurto": "PORTARIA N° 027 DE 16 DE DEZEMBRO DE 2026 DISPÕE SOBRE O LICENCIAMENTO AMBIENTAL RELATIVA À ATIVIDADE DE OBRAS CIVIS, EXERCIDA POR MUNICÍPIO DE SERRA DO RAMALHO.\nATA DE ASSEMBLEIA DE CONSTITUIÇÃO DO GRUPO INSTITUCIONAL DO PODER PÚBLICO - GIPP DO MUNICIPIO DE SERRA DO RAMALHO - BA, EM CONFORMIDADE COM A PORTARIA 75, DE 28 DE JANEIRO DE 2025, MINISTÉRIO DAS CIDADES, PARA ACOMPANHAMENTO DA EXECUÇÃO DO TRABALHO SOCIAL NO",
+      "atosLicitatorios": [],
+      "licitacoesVinculadas": [],
+      "contratacoesVinculadas": []
+    },
+    {
       "id": "diario-2149",
       "edicao": 2149,
       "data": "16/12/2026",
       "pdfUrl": "http://procede.api.br/pdfGateway/serradoramalho/publicacoes/Diario Oficial - PREFEITURA MUNICIPAL DE SERRA DO RAMALHO - Ed 2149.pdf",
-      "totalAtos": 9,
+      "totalAtos": 10,
       "resumoCurto": "LEI N° 730 DE 16 DE DEZEMBRO DE 2026. DISPÕE SOBRE A DENOMINAÇÃO DO POSTO DE SAÚDE DA COMUNIDADE DE PALMAS,COMO ONILDO ALVES E DÁ OUTRAS PROVIDÊNCIAS.\nLEI N° 731 DE 16 DE DEZEMBRO DE 2026. DISPÕE SOBRE A DENOMINAÇÃO DO POSTO DE SAÚDE DA AGROVILA 07, COMO MARINALVA PEREIRA ALVES, E DÁ OUTRAS PROVIDÊNCIAS.\nLEI Nº 729 DE 16 DE DEZEMBRO DE 2026 INSTITUI O DIA MUNICIPAL DA PESSOA IDOSA NO MUNICÍPIO DE SERRA DO RAMALHO, ES",
       "atosLicitatorios": [],
       "licitacoesVinculadas": [],
