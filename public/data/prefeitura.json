@@ -5,8 +5,8 @@
     "cityUf": "BA",
     "cnpj": "16.417.784/0001-98",
     "anoReferencia": 2026,
-    "collectedAt": "2026-12-19T14:50:18.900Z",
-    "portalAtualizadoEm": "19/12/2026 00:00:00",
+    "collectedAt": "2026-12-22T16:22:00.949Z",
+    "portalAtualizadoEm": "22/12/2026 00:00:00",
     "fonte": "Portal da Transparência da Prefeitura (Fator Sistemas + Procede / Diário Oficial)",
     "linksOficiais": [
       {
@@ -56,9 +56,9 @@
     ]
   },
   "resumo": {
-    "empenhado": 122855306.36,
-    "liquidado": 118941261.6,
-    "pago": 113826822.29,
+    "empenhado": 123390838.26,
+    "liquidado": 119587347.8,
+    "pago": 118531417.07,
     "valorContratos": 0,
     "totalLicitacoes": 49,
     "totalContratos": 330,
