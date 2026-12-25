@@ -7,7 +7,7 @@
     "sourceType": "betha-diario",
     "sourceAdapter": "sai-v3",
     "orgaoNome": "Câmara Municipal de Serra do Ramalho",
-    "collectedAt": "2026-12-22T16:21:29.988Z",
+    "collectedAt": "2026-12-25T16:08:18.236Z",
     "legislatureStart": "2025-01-01",
     "legislaturaLabel": "2025–2028",
     "totalCadeiras": 13,
@@ -30,19 +30,19 @@
   },
   "resumo": {
     "mandatoAtual": {
-      "total": 370,
+      "total": 379,
       "pedido": 128,
       "cobranca": 16,
-      "homenagem": 14,
-      "lei": 212,
+      "homenagem": 15,
+      "lei": 220,
       "outros": 0
     },
     "historico": {
-      "total": 761,
+      "total": 770,
       "pedido": 281,
       "cobranca": 56,
-      "homenagem": 37,
-      "lei": 387,
+      "homenagem": 38,
+      "lei": 395,
       "outros": 0
     }
   },
@@ -421,19 +421,19 @@
       "foto": "",
       "linkOficial": "https://transparencia.camaraserradoramalho.ba.gov.br/indicacao-requerimento",
       "totais": {
-        "total": 137,
+        "total": 138,
         "pedido": 0,
         "cobranca": 0,
         "homenagem": 2,
-        "lei": 135,
+        "lei": 136,
         "outros": 0
       },
       "totaisMandatoAtual": {
-        "total": 90,
+        "total": 91,
         "pedido": 0,
         "cobranca": 0,
         "homenagem": 2,
-        "lei": 88,
+        "lei": 89,
         "outros": 0
       },
       "percentualTrabalho": 99,
@@ -477,19 +477,19 @@
       "foto": "",
       "linkOficial": "https://transparencia.camaraserradoramalho.ba.gov.br/indicacao-requerimento",
       "totais": {
-        "total": 6,
+        "total": 7,
         "pedido": 0,
         "cobranca": 0,
         "homenagem": 0,
-        "lei": 6,
+        "lei": 7,
         "outros": 0
       },
       "totaisMandatoAtual": {
-        "total": 3,
+        "total": 4,
         "pedido": 0,
         "cobranca": 0,
         "homenagem": 0,
-        "lei": 3,
+        "lei": 4,
         "outros": 0
       },
       "percentualTrabalho": 100,
@@ -2399,26 +2399,26 @@
     {
       "id": "outros-temas",
       "label": "Outros temas",
-      "total": 312,
-      "totalMandatoAtual": 154
+      "total": 315,
+      "totalMandatoAtual": 157
     },
     {
       "id": "esporte-lazer",
       "label": "Praças, Esporte e Lazer",
-      "total": 114,
-      "totalMandatoAtual": 63
+      "total": 116,
+      "totalMandatoAtual": 65
     },
     {
       "id": "saude",
       "label": "Saúde",
-      "total": 67,
-      "totalMandatoAtual": 39
+      "total": 69,
+      "totalMandatoAtual": 41
     },
     {
       "id": "educacao",
       "label": "Educação",
-      "total": 61,
-      "totalMandatoAtual": 34
+      "total": 62,
+      "totalMandatoAtual": 35
     },
     {
       "id": "asfalto",
@@ -2447,8 +2447,8 @@
     {
       "id": "homenagens-titulos",
       "label": "Homenagens e Títulos",
-      "total": 37,
-      "totalMandatoAtual": 14
+      "total": 38,
+      "totalMandatoAtual": 15
     },
     {
       "id": "transito-seguranca",
@@ -2470,6 +2470,208 @@
     }
   ],
   "propostas": [
+    {
+      "id": "sai-lei-224746",
+      "tipoOriginal": "Leis",
+      "numero": "Leis nº 731",
+      "ano": 2026,
+      "data": "2026-12-24",
+      "dataExata": true,
+      "ementa": "Dispõe sobre a denominação do posto de saúde da agrovila 07, como marinalva pereira alves, e dá outras providências. .",
+      "justificativa": "Matéria normativa (Leis) ligada à área de saúde voltado para Agrovila 07. O texto integral e a exposição de motivos estão no PDF oficial.",
+      "justificativaOrigem": "resumo",
+      "categoria": "lei",
+      "regra": "Projeto de lei, lei, resolução ou decreto",
+      "temas": [
+        {
+          "id": "saude",
+          "label": "Saúde"
+        }
+      ],
+      "lugares": [
+        "Agrovila 07"
+      ],
+      "autoresSlugs": [
+        "poder-legislativo"
+      ],
+      "autoresNomes": [
+        "Poder Legislativo"
+      ],
+      "situacao": "",
+      "linkOficial": "https://sai2.io.org.br/Handler.ashx?f=f&query=fe7bb393-88ee-4500-9c2c-60cd6c239c6e.pdf",
+      "fonte": "Portal da Transparência (Leis e Atos Normativos)",
+      "legislaturaAtual": true
+    },
+    {
+      "id": "sai-lei-224745",
+      "tipoOriginal": "Leis",
+      "numero": "Leis nº 730",
+      "ano": 2026,
+      "data": "2026-12-24",
+      "dataExata": true,
+      "ementa": "Dispõe sobre a denominação do posto de saúde da comunidade de palmas,como onildo alves e dá outras providências.",
+      "justificativa": "Matéria normativa (Leis) ligada à área de saúde voltado para Comunidade De Palmas. O texto integral e a exposição de motivos estão no PDF oficial.",
+      "justificativaOrigem": "resumo",
+      "categoria": "lei",
+      "regra": "Projeto de lei, lei, resolução ou decreto",
+      "temas": [
+        {
+          "id": "saude",
+          "label": "Saúde"
+        }
+      ],
+      "lugares": [
+        "Comunidade De Palmas"
+      ],
+      "autoresSlugs": [],
+      "autoresNomes": [
+        "Poder Executivo"
+      ],
+      "situacao": "",
+      "linkOficial": "https://sai2.io.org.br/Handler.ashx?f=f&query=84f4055c-c576-4966-acdd-01719c3835c4.pdf",
+      "fonte": "Portal da Transparência (Leis e Atos Normativos)",
+      "legislaturaAtual": true
+    },
+    {
+      "id": "sai-lei-224744",
+      "tipoOriginal": "Leis",
+      "numero": "Leis nº 729",
+      "ano": 2026,
+      "data": "2026-12-24",
+      "dataExata": true,
+      "ementa": "Institui o Dia Municipal da Pessoa Idosa no Município de Serra do Ramalho, Estado da Bahia, e dá outras providências.",
+      "justificativa": "Proposição honorífica ou de denominação (Leis). Os motivos e a biografia da homenagem constam no documento oficial.",
+      "justificativaOrigem": "resumo",
+      "categoria": "homenagem",
+      "regra": "Homenagem, título honorífico, moção ou denominação",
+      "temas": [
+        {
+          "id": "homenagens-titulos",
+          "label": "Homenagens e Títulos"
+        }
+      ],
+      "lugares": [],
+      "autoresSlugs": [],
+      "autoresNomes": [
+        "Poder Executivo"
+      ],
+      "situacao": "",
+      "linkOficial": "https://sai2.io.org.br/Handler.ashx?f=f&query=c8ce1e81-2bac-495b-9ebe-9c18a23e4708.pdf",
+      "fonte": "Portal da Transparência (Leis e Atos Normativos)",
+      "legislaturaAtual": true
+    },
+    {
+      "id": "sai-lei-224743",
+      "tipoOriginal": "Leis",
+      "numero": "Leis nº 728",
+      "ano": 2026,
+      "data": "2026-12-24",
+      "dataExata": true,
+      "ementa": "Reestrutura a organização da Secretaria Municipal de Cultura, Lazer e Turismo, modifica sua denominação, desvincula a Diretoria Municipal de Esportes, a Coordenação Municipal de E...",
+      "justificativa": "Reestrutura a organização da Secretaria Municipal de Cultura, Lazer e Turismo, modifica sua denominação, desvincula a Diretoria Municipal de Esportes, a Coordenação Municipal de E...",
+      "justificativaOrigem": "oficial",
+      "categoria": "lei",
+      "regra": "Projeto de lei, lei, resolução ou decreto",
+      "temas": [
+        {
+          "id": "esporte-lazer",
+          "label": "Praças, Esporte e Lazer"
+        }
+      ],
+      "lugares": [],
+      "autoresSlugs": [],
+      "autoresNomes": [
+        "Poder Executivo"
+      ],
+      "situacao": "",
+      "linkOficial": "https://sai2.io.org.br/Handler.ashx?f=f&query=380ae7f9-61b5-4c44-a0cf-67026821c347.pdf",
+      "fonte": "Portal da Transparência (Leis e Atos Normativos)",
+      "legislaturaAtual": true
+    },
+    {
+      "id": "sai-lei-224742",
+      "tipoOriginal": "Leis",
+      "numero": "Leis nº 727",
+      "ano": 2026,
+      "data": "2026-12-24",
+      "dataExata": true,
+      "ementa": "Altera a Lei nº 713, de 06 de julho de 2026, que estabelece as Diretrizes Orçamentárias para a elaboração da Lei Orçamentária Anual de 2027, para incluir diretrizes de priorização...",
+      "justificativa": "Altera a Lei nº 713, de 06 de julho de 2026, que estabelece as Diretrizes Orçamentárias para a elaboração da Lei Orçamentária Anual de 2027, para incluir diretrizes de priorização...",
+      "justificativaOrigem": "oficial",
+      "categoria": "lei",
+      "regra": "Projeto de lei, lei, resolução ou decreto",
+      "temas": [
+        {
+          "id": "outros-temas",
+          "label": "Outros temas"
+        }
+      ],
+      "lugares": [],
+      "autoresSlugs": [],
+      "autoresNomes": [
+        "Poder Executivo"
+      ],
+      "situacao": "",
+      "linkOficial": "https://sai2.io.org.br/Handler.ashx?f=f&query=f12ca981-933c-40cc-820b-b4dbb473ebc0.pdf",
+      "fonte": "Portal da Transparência (Leis e Atos Normativos)",
+      "legislaturaAtual": true
+    },
+    {
+      "id": "sai-lei-224740",
+      "tipoOriginal": "Leis",
+      "numero": "Leis nº 725",
+      "ano": 2026,
+      "data": "2026-12-24",
+      "dataExata": true,
+      "ementa": "Dispõe sobre o reconhecimento e a regularização da Escola Municipal Indígena Apolônio Pankaru, localizada na Aldeia Vargem Alegre, no Município de Serra do Ramalho, Estado da Bahi...",
+      "justificativa": "Dispõe sobre o reconhecimento e a regularização da Escola Municipal Indígena Apolônio Pankaru, localizada na Aldeia Vargem Alegre, no Município de Serra do Ramalho, Estado da Bahi...",
+      "justificativaOrigem": "oficial",
+      "categoria": "lei",
+      "regra": "Projeto de lei, lei, resolução ou decreto",
+      "temas": [
+        {
+          "id": "educacao",
+          "label": "Educação"
+        }
+      ],
+      "lugares": [],
+      "autoresSlugs": [],
+      "autoresNomes": [
+        "Poder Executivo"
+      ],
+      "situacao": "",
+      "linkOficial": "https://sai2.io.org.br/Handler.ashx?f=f&query=22cb5164-0c00-427b-9e58-68d7be540854.pdf",
+      "fonte": "Portal da Transparência (Leis e Atos Normativos)",
+      "legislaturaAtual": true
+    },
+    {
+      "id": "sai-lei-224739",
+      "tipoOriginal": "Leis",
+      "numero": "Leis nº 724",
+      "ano": 2026,
+      "data": "2026-12-24",
+      "dataExata": true,
+      "ementa": "Dispõe sobre a criação do Fundo Municipal de Cultura do Município de Serra do Ramalho e dá outras providências.",
+      "justificativa": "Matéria normativa (Leis) ligada à área de praças, esporte e lazer. O texto integral e a exposição de motivos estão no PDF oficial.",
+      "justificativaOrigem": "resumo",
+      "categoria": "lei",
+      "regra": "Projeto de lei, lei, resolução ou decreto",
+      "temas": [
+        {
+          "id": "esporte-lazer",
+          "label": "Praças, Esporte e Lazer"
+        }
+      ],
+      "lugares": [],
+      "autoresSlugs": [],
+      "autoresNomes": [
+        "Poder Executivo"
+      ],
+      "situacao": "",
+      "linkOficial": "https://sai2.io.org.br/Handler.ashx?f=f&query=c088f620-984b-4ed3-b778-e128ce49cdce.pdf",
+      "fonte": "Portal da Transparência (Leis e Atos Normativos)",
+      "legislaturaAtual": true
+    },
     {
       "id": "sai-lei-220346",
       "tipoOriginal": "Projetos de Lei",
@@ -2555,6 +2757,36 @@
       ],
       "situacao": "Em tramitação",
       "linkOficial": "https://sai2.io.org.br/Handler.ashx?f=f&query=114c896b-f067-4c8c-8c1b-24b2669abfa5.pdf",
+      "fonte": "Portal da Transparência (Leis e Atos Normativos)",
+      "legislaturaAtual": true
+    },
+    {
+      "id": "sai-lei-224741",
+      "tipoOriginal": "Leis",
+      "numero": "Leis nº 726",
+      "ano": 2026,
+      "data": "2026-12-10",
+      "dataExata": true,
+      "ementa": "“Estima a Receita e Fixa a Despesa do Orçamento Anual do Município de Serra do Ramalho, para o exercício de 2027”.",
+      "justificativa": "Matéria normativa (Leis) ligada à área de outros temas. O texto integral e a exposição de motivos estão no PDF oficial.",
+      "justificativaOrigem": "resumo",
+      "categoria": "lei",
+      "regra": "Projeto de lei, lei, resolução ou decreto",
+      "temas": [
+        {
+          "id": "outros-temas",
+          "label": "Outros temas"
+        }
+      ],
+      "lugares": [],
+      "autoresSlugs": [
+        "loa-lei-orcamentaria-anual"
+      ],
+      "autoresNomes": [
+        "Loa - Lei Orçamentária Anual"
+      ],
+      "situacao": "",
+      "linkOficial": "https://sai2.io.org.br/Handler.ashx?f=f&query=84bb9fec-633d-402f-83f9-78d6373c2096.pdf",
       "fonte": "Portal da Transparência (Leis e Atos Normativos)",
       "legislaturaAtual": true
     },
@@ -3095,6 +3327,34 @@
       ],
       "situacao": "",
       "linkOficial": "https://sai2.io.org.br/Handler.ashx?f=f&query=7243e27a-fc4b-401d-ae1f-b04b2f3472cd.pdf",
+      "fonte": "Portal da Transparência (Leis e Atos Normativos)",
+      "legislaturaAtual": true
+    },
+    {
+      "id": "sai-lei-224738",
+      "tipoOriginal": "Leis",
+      "numero": "Leis nº 723",
+      "ano": 2026,
+      "data": "2026-11-20",
+      "dataExata": true,
+      "ementa": "Dispõe sobre alterações na Lei Complementar Municipal nº 517 de 28 de junho de 2022, e dá outras providências.",
+      "justificativa": "Matéria normativa (Leis) ligada à área de outros temas. O texto integral e a exposição de motivos estão no PDF oficial.",
+      "justificativaOrigem": "resumo",
+      "categoria": "lei",
+      "regra": "Projeto de lei, lei, resolução ou decreto",
+      "temas": [
+        {
+          "id": "outros-temas",
+          "label": "Outros temas"
+        }
+      ],
+      "lugares": [],
+      "autoresSlugs": [],
+      "autoresNomes": [
+        "Poder Executivo"
+      ],
+      "situacao": "",
+      "linkOficial": "https://sai2.io.org.br/Handler.ashx?f=f&query=1fcab6f3-0585-4a36-8cda-53d24677f3b3.pdf",
       "fonte": "Portal da Transparência (Leis e Atos Normativos)",
       "legislaturaAtual": true
     },
