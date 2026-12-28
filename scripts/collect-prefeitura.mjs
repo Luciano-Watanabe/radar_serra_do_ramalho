@@ -61,9 +61,29 @@ async function main() {
     }
   }
 
+  const outDir = path.join(cwd, 'public', 'data');
+  const outPath = path.join(outDir, 'prefeitura.json');
+  const prevPublished = fs.existsSync(outPath)
+    ? JSON.parse(fs.readFileSync(outPath, 'utf8'))
+    : null;
+
   const base = normalizeFatorPrefeitura(raw, cityConfig);
+
+  // Preserva dados anteriores caso algum sub-endpoint do Fator tenha dado timeout
+  const licitacoesFinais =
+    base.licitacoes.length > 0 ? base.licitacoes : prevPublished?.licitacoes || [];
+  const despesasFinais =
+    base.despesas.length > 0 ? base.despesas : prevPublished?.despesas || [];
+  const empenhadoFinal = base.resumo.empenhado || prevPublished?.resumo?.empenhado || 0;
+  const liquidadoFinal = base.resumo.liquidado || prevPublished?.resumo?.liquidado || 0;
+  const pagoFinal = base.resumo.pago || prevPublished?.resumo?.pago || 0;
+  const obrasFinal =
+    base.resumo.obras?.total > 0
+      ? base.resumo.obras
+      : prevPublished?.resumo?.obras || base.resumo.obras;
+
   const linked = linkProcurementChain({
-    licitacoes: base.licitacoes,
+    licitacoes: licitacoesFinais,
     procedeRaw,
     cityConfig,
   });
@@ -71,10 +91,18 @@ async function main() {
   const output = {
     meta: {
       ...base.meta,
+      portalAtualizadoEm:
+        base.meta.portalAtualizadoEm || prevPublished?.meta?.portalAtualizadoEm || '',
       fonte: 'Portal da Transparência da Prefeitura (Fator Sistemas + Procede / Diário Oficial)',
     },
     resumo: {
       ...base.resumo,
+      empenhado: empenhadoFinal,
+      liquidado: liquidadoFinal,
+      pago: pagoFinal,
+      obras: obrasFinal,
+      totalLicitacoes: linked.licitacoes.length,
+      totalDespesas: despesasFinais.length,
       totalContratos: linked.estatisticasCruzamento.totalContratacoes,
       totalDiarioEdicoes: linked.estatisticasCruzamento.totalDiarioEdicoes,
       licitacoesComContrato: linked.estatisticasCruzamento.licitacoesComContrato,
@@ -84,12 +112,10 @@ async function main() {
     licitacoes: linked.licitacoes,
     contratacoes: linked.contratacoes,
     diarioEdicoes: linked.diarioEdicoes,
-    despesas: base.despesas,
+    despesas: despesasFinais,
   };
 
-  const outDir = path.join(cwd, 'public', 'data');
   fs.mkdirSync(outDir, { recursive: true });
-  const outPath = path.join(outDir, 'prefeitura.json');
   fs.writeFileSync(outPath, JSON.stringify(output, null, 2), 'utf8');
 
   console.log('\n[Prefeitura] Cruzamento concluído com sucesso!');

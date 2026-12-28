@@ -47,7 +47,7 @@ jobs:
           LEGISLATURE_START: ${{ vars.LEGISLATURE_START || '2025-01-01' }}
         run: |
           node scripts/collect.mjs
-          node scripts/collect-prefeitura.mjs
+          node scripts/collect-prefeitura.mjs || echo "::warning::Coleta da Prefeitura falhou parcialmente; mantendo último snapshot válido."
 
       - name: Coletar Base dos Dados (BigQuery, opcional se GCP_SA_KEY estiver configurada)
         env:

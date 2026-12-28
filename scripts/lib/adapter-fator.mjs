@@ -128,30 +128,38 @@ function extractHtmlTableRows(html) {
   return rows;
 }
 
-async function fetchFatorDataset({ pageFile, loadFile, loadQuery, tipoId, fatorId, label }) {
-  console.log(`[Prefeitura/Fator] Iniciando sessão em ${pageFile} (${label})...`);
-  const pageRes = await fetchWithSession(`${FATOR_BASE}${pageFile}?id=${encodeURIComponent(fatorId)}`);
-  const numericId = extractNumericId(pageRes.text);
-  const updatedAt = extractUpdatedAt(pageRes.text);
-  let jar = pageRes.jar;
+async function fetchFatorDataset({ pageFile, loadFile, loadQuery, tipoId, fatorId, label, timeoutMs = 45000 }) {
+  for (let attempt = 1; attempt <= 2; attempt++) {
+    try {
+      console.log(`[Prefeitura/Fator] Iniciando sessão em ${pageFile} (${label}${attempt > 1 ? ` · tentativa ${attempt}` : ''})...`);
+      const pageRes = await fetchWithSession(`${FATOR_BASE}${pageFile}?id=${encodeURIComponent(fatorId)}`, {}, 25000);
+      const numericId = extractNumericId(pageRes.text);
+      const updatedAt = extractUpdatedAt(pageRes.text);
+      let jar = pageRes.jar;
 
-  await sleep(350);
-  const fullLoadUrl = `${FATOR_BASE}${loadFile}?${loadQuery(numericId)}`;
-  console.log(`[Prefeitura/Fator] Carregando ${label}...`);
-  const loadRes = await fetchWithSession(fullLoadUrl, jar, 35000);
-  jar = loadRes.jar;
+      await sleep(350);
+      const fullLoadUrl = `${FATOR_BASE}${loadFile}?${loadQuery(numericId)}`;
+      console.log(`[Prefeitura/Fator] Carregando ${label}...`);
+      const loadRes = await fetchWithSession(fullLoadUrl, jar, timeoutMs);
+      jar = loadRes.jar;
 
-  await sleep(350);
-  const exportUrl = `${FATOR_BASE}imprimir.php?id=${numericId}&tipo=${tipoId}&id=${encodeURIComponent(fatorId)}&tipodoc=JSON`;
-  const jsonRes = await fetchWithSession(exportUrl, jar, 30000);
-  const parsed = tryParseJson(jsonRes.text);
+      await sleep(350);
+      const exportUrl = `${FATOR_BASE}imprimir.php?id=${numericId}&tipo=${tipoId}&id=${encodeURIComponent(fatorId)}&tipodoc=JSON`;
+      const jsonRes = await fetchWithSession(exportUrl, jar, 35000);
+      const parsed = tryParseJson(jsonRes.text);
 
-  let rows = Array.isArray(parsed) ? parsed : [];
-  if (rows.length === 0) {
-    rows = extractHtmlTableRows(loadRes.text);
+      let rows = Array.isArray(parsed) ? parsed : [];
+      if (rows.length === 0) {
+        rows = extractHtmlTableRows(loadRes.text);
+      }
+      console.log(`[Prefeitura/Fator] ${label}: ${rows.length} registros`);
+      return { rows, updatedAt, jar, numericId, ok: true };
+    } catch (err) {
+      console.warn(`[Prefeitura/Fator] Aviso em ${label} (tentativa ${attempt}): ${err.message}`);
+      if (attempt < 2) await sleep(2000);
+    }
   }
-  console.log(`[Prefeitura/Fator] ${label}: ${rows.length} registros`);
-  return { rows, updatedAt, jar, numericId };
+  return { rows: [], updatedAt: '', jar: {}, numericId: '962', ok: false };
 }
 
 async function fetchPrefeituraObras(prefeituraUrl) {
@@ -198,17 +206,7 @@ export async function collectFatorPrefeituraRaw(cityConfig) {
     tipoId: 7,
     fatorId,
     label: `Licitações ${currentYear}`,
-  });
-
-  await sleep(400);
-  const contratos = await fetchFatorDataset({
-    pageFile: 'contrato.php',
-    loadFile: 'carregaContrato.php',
-    loadQuery: (numId) =>
-      `id=${numId}&unidade_gestora=&DT_ASSINATURA=${encodeURIComponent(startDate)}&DT_ASSINATURA_fim=${encodeURIComponent(endDate)}&DT_PUBLICACAO=&DT_PUBLICACAO_fim=&DT_INICIO_EXECUCAO=&DT_INICIO_EXECUCAO_fim=&DT_TERMINO=&DT_TERMINO_fim=&ID_TIPO_CONTRATO=`,
-    tipoId: 5,
-    fatorId,
-    label: `Contratos ${currentYear}`,
+    timeoutMs: 45000,
   });
 
   await sleep(400);
@@ -220,23 +218,26 @@ export async function collectFatorPrefeituraRaw(cityConfig) {
     tipoId: 2,
     fatorId,
     label: `Despesas e Pagamentos ${currentYear}`,
+    timeoutMs: 75000,
   });
 
   const totais = { empenhado: 0, liquidado: 0, pago: 0 };
-  for (const [key, param] of [
-    ['empenhado', 'empenhadocalc'],
-    ['liquidado', 'liquidacaocalc'],
-    ['pago', 'pagamentocalc'],
-  ]) {
-    try {
-      const r = await fetchWithSession(
-        `${FATOR_BASE}carregaDespesaSub.php?${param}&id=${encodeURIComponent(fatorId)}`,
-        despesas.jar,
-        15000
-      );
-      totais[key] = parseCurrencyBr(stripHtml(r.text));
-    } catch {
-      totais[key] = 0;
+  if (despesas.ok) {
+    for (const [key, param] of [
+      ['empenhado', 'empenhadocalc'],
+      ['liquidado', 'liquidacaocalc'],
+      ['pago', 'pagamentocalc'],
+    ]) {
+      try {
+        const r = await fetchWithSession(
+          `${FATOR_BASE}carregaDespesaSub.php?${param}&id=${encodeURIComponent(fatorId)}`,
+          despesas.jar,
+          25000
+        );
+        totais[key] = parseCurrencyBr(stripHtml(r.text));
+      } catch {
+        totais[key] = 0;
+      }
     }
   }
 
@@ -247,11 +248,11 @@ export async function collectFatorPrefeituraRaw(cityConfig) {
     fatorId,
     anoReferencia: currentYear,
     collectedAt: new Date().toISOString(),
-    portalAtualizadoEm: despesas.updatedAt || lic.updatedAt || contratos.updatedAt || '',
+    portalAtualizadoEm: despesas.updatedAt || lic.updatedAt || '',
     totaisDespesa: totais,
     obras,
     licitacoesRaw: lic.rows,
-    contratosRaw: contratos.rows,
+    contratosRaw: [],
     despesasRaw: despesas.rows,
   };
 }
